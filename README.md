@@ -4,9 +4,9 @@
 <br />
 
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,materialui,bootstrap,sass,regex" /><br/>
-    <img src="https://skillicons.dev/icons?i=npm,vite,vitest,jest,nodejs,express,prisma,postgresql,mysql,sqlite,redis,mongodb" /><br/>
-    <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,java,python,vscode,visualstudio,arduino,git,github,docker" /><br/>
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,materialui,bootstrap,regex" /><br/>
+    <img src="https://skillicons.dev/icons?i=npm,vite,vitest,nodejs,express,prisma,postgresql,mysql,sqlite,redis,mongodb" /><br/>
+    <img src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,java,python,vscode,arduino,git,github,docker" /><br/>
 </p>
 
 <br />
